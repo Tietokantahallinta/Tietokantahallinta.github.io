@@ -53,11 +53,15 @@ Tietokannan siirtoon on useita vaihtoehtoja:
 |---------------|-----------------------------------------------------------|---------------------------------------------------|
 | Ylläpito      | Microsoft huolehtii päivityksistä ja käyttöjärjestelmästä | Käyttäjä vastaa kaikesta                          |
 | Skaalautuvuus | Dynaaminen, voidaan säätää kuormituksen mukaan            | Manuaalinen resurssien lisäys                     |
+| Levytila      | Helposti lisää tarpeen mukaan                             | Hankittaja ja asennettava itse                    |
 | Varmistukset  | Automaattiset, jopa PITR (Point-in-Time Restore)          | Manuaaliset tai skriptatut                        |
-| Saatavuus     | Sisäänrakennettu korkea saatavuus                         | Vaatii konfiguraatiota ja lisenssejä              |
+| Käytettävyys  | Sisäänrakennettu korkea käytettävyys                      | Vaatii konfiguraatiota ja lisenssejä              |
 | Monitorointi  | Azure Monitor, Query Performance Insight                  | SQL Server Management Studio, 3rd party -työkalut |
+| Salaus        | Levysalaus aina päällä                                    | Salaus ja asetukset tehtävä itse                  |
 
 ---
+
+
 
 ## Hinnoittelu
 

@@ -53,7 +53,7 @@
 USE msdb;
 EXEC msdb.dbo.sp_add_alert
     @name = N'Log täynnä',
-    @message_id = 9002,
+    @message        _id = 9002,
     @severity = 0,
     @enabled = 1,
     @delay_between_responses = 300,
