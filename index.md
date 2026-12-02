@@ -7,23 +7,17 @@ Tervetuloa kurssille.
 Sisältöä, tarkentuu kurssin aikana:  
 
 - Tietokantojen elikaari
-- Tietokantapalvelimen asennus, rakenne, toiminta ja sen tarjoamat palvelut
+- Tietokantapalvelimen asennus, konfigurointi, rakenne ja toiminta, käynnistykseen liittyvät tiedot
 - Systeemitietokannat: master, tempdb, msdb ja model
-- Tietokantapalvelimen asennus ja konfigurointi, käynnistykseen liittyvät tiedot
 - Tietokannan luonti ja konfigurointi
-- Taulujen luonti, pääavaimet, ulkoiset viite-eheysavaimet sekä ulkoinen indeksien luonti hakujen nopeuttamiseksi ja eheytys
-- Käyttäjätunnukset, oikeudet, käyttäjäryhmät (roolit)
+- Taulujen luonti, pääavaimet, viiteavaimet sekä indeksien luonti hakujen nopeuttamiseksi ja eheytys
+- Login, käyttäjät, oikeudet, käyttäjäryhmät (roolit)
 - Roolien oikeudet tietokantoihin ja tauluihin ja sql-komentoihin
 - Tietoturva, tietokantojen suojaus
 - Transaktiot ja niihin liittyvät ongelmatilanteet ja selviäminen
-- Varmistustenteko ja niiden palauttaminen (backup, restore)
-- Disaster Recovery: 
-- taulun eheyttäminen ja seuranta 
-- indeksien eheyttäminen ja seuranta
-- SQL Query Optimization
+- Varmistukset ja palauttaminen (backup, restore)
 - Tietokantapalvelimen ylläpitäjän tehtävät ja automatisointi
-- Tallennetut proseduurit automatisoinnissa ja laajemmin.
-
+- Tallennetut proseduurit, triggerit ja funktiot
 
 
 **Tietokannan elinkaareen liittyviä toimintoja**
@@ -36,7 +30,7 @@ Sisältöä, tarkentuu kurssin aikana:
 7. Varmistukset
 8. Käyttöönotto
 9. Ylläpito, uudet taulut, taulujen päivitykset
-10. Mahdolliset import/export -toiminnot
+10. Import/export -toiminnot
 11. Suorituskyvyn optimointi (mm. indeksit)
 12. Tietokannan siirto
 
@@ -45,7 +39,7 @@ Muita asioita näiden lisäksi, joita käsitellään kurssilla:
 - vaativat SQL-komennot
 - temp-taulut
 - rakenteiden muutokset
-- lokitus
+- muutoslokit
 
 ### Loppukommentti jo heti kurssin alkuun
 Tällä kurssilla ehditään käsittelemään vain pieni osa SQL Serveriin liittyvistä palveluista, ominaisuuksista, optimoinnista ja asetuksista. Kokonaiskuva ja tietokannan elinkaari ovat tärkeimmät tavoitteet kurssilla.
